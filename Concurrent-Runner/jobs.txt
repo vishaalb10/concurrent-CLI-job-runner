@@ -1,0 +1,100 @@
+echo "Job 1: Basic echo"
+echo "Job 2: Hello World"
+echo "Job 3: Working directory check" && pwd
+echo "Job 4: Current user" && whoami
+echo "Job 5: Simple arithmetic" && expr 5 + 5
+echo "Job 6: Echoing environment variable" && echo $USER
+echo "Job 7: Multi-step chain 1" && sleep 1 && echo "Chain 1 done"
+echo "Job 8: Multi-step chain 2" && sleep 1 && echo "Chain 2 done"
+echo "Job 9: Multi-step chain 3" && sleep 1 && echo "Chain 3 done"
+echo "Job 10: Multi-step chain 4" && sleep 1 && echo "Chain 4 done"
+echo "Job 11: Parallel task block A" && sleep 1
+echo "Job 12: Parallel task block B" && sleep 1
+echo "Job 13: Parallel task block C" && sleep 1
+echo "Job 14: Parallel task block D" && sleep 1
+echo "Job 15: Parallel task block E" && sleep 1
+echo "Job 16: Parallel task block F" && sleep 1
+echo "Job 17: Parallel task block G" && sleep 1
+echo "Job 18: Parallel task block H" && sleep 1
+echo "Job 19: Parallel task block I" && sleep 1
+echo "Job 20: Parallel task block J" && sleep 1
+echo "Job 21: Testing stderr output" && echo "this is an error message" >&2
+echo "Job 22: Another stderr test" && echo "warning log here" >&2
+echo "Job 23: Counting files" && ls -la | wc -l
+echo "Job 24: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 25: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 26: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 27: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 28: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 29: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 30: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 31: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 32: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 33: Quick pause" && sleep 2 && echo "Paused for 2s"
+echo "Job 34: Sequential pipe test" && echo "hello go runner" | tr 'a-z' 'A-Z'
+echo "Job 35: Sequential pipe test 2" && echo "SYSTEM STABLE" | tr 'A-Z' 'a-z'
+echo "Job 36: Date check" && date
+echo "Job 37: Hostname check" && hostname
+echo "Job 38: CPU info check line" && lscpu | grep "Architecture"
+echo "Job 39: Memory overview check" && free -h | head -n 2
+echo "Job 40: Disk space check" && df -h /
+echo "Job 41: Fast loop simulation 1" && for i in {1..3}; do echo "Loop $i"; done
+echo "Job 42: Fast loop simulation 2" && for i in {1..3}; do echo "Count $i"; done
+echo "Job 43: Fast loop simulation 3" && for i in {1..3}; do echo "Index $i"; done
+echo "Job 44: Fast loop simulation 4" && for i in {1..3}; do echo "Num $i"; done
+echo "Job 45: Fast loop simulation 5" && for i in {1..3}; do echo "Step $i"; done
+echo "Job 46: Random text generator check" && head -c 20 /dev/urandom | base64
+echo "Job 47: Random text generator check 2" && head -c 20 /dev/urandom | base64
+echo "Job 48: Sleep 1 second" && sleep 1
+echo "Job 49: Sleep 1 second" && sleep 1
+echo "Job 50: Sleep 1 second" && sleep 1
+echo "Job 51: Sleep 1 second" && sleep 1
+echo "Job 52: Sleep 1 second" && sleep 1
+echo "Job 53: Sleep 1 second" && sleep 1
+echo "Job 54: Sleep 1 second" && sleep 1
+echo "Job 55: Sleep 1 second" && sleep 1
+echo "Job 56: Sleep 1 second" && sleep 1
+echo "Job 57: Sleep 1 second" && sleep 1
+echo "Job 58: Sleep 1 second" && sleep 1
+echo "Job 59: Sleep 1 second" && sleep 1
+echo "Job 60: Sleep 1 second" && sleep 1
+echo "Job 61: String matching grep test" && echo "apple banana cherry" | grep -o "banana"
+echo "Job 62: Python version check (if available)" && python3 --version
+echo "Job 63: Node version check (if available)" && node -v
+echo "Job 64: Go version check" && go version
+echo "Job 65: Environment variables count" && printenv | wc -l
+echo "Job 66: Testing arithmetic scaling" && expr 100 / 4
+echo "Job 67: Testing string length" && echo "ConcurrentRunner" | wc -c
+echo "Job 68: Reverse text test" && echo "abcdef" | rev
+echo "Job 69: Base64 encode test" && echo "hello portfolio" | base64
+echo "Job 70: Base64 decode test" && echo "aGVsbG8gcG9ydGZvbGlvCg==" | base64 -d
+echo "Job 71: Quick sleep burst" && sleep 1
+echo "Job 72: Quick sleep burst" && sleep 1
+echo "Job 73: Quick sleep burst" && sleep 1
+echo "Job 74: Quick sleep burst" && sleep 1
+echo "Job 75: Quick sleep burst" && sleep 1
+echo "Job 76: Quick sleep burst" && sleep 1
+echo "Job 77: Quick sleep burst" && sleep 1
+echo "Job 78: Quick sleep burst" && sleep 1
+echo "Job 79: Quick sleep burst" && sleep 1
+echo "Job 80: Quick sleep burst" && sleep 1
+exit 3
+false
+exit 2
+false
+exit 5
+false
+exit 4
+false
+exit 10
+false
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
+sleep 15
