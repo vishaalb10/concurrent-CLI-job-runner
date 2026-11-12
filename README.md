@@ -87,3 +87,9 @@ go run . -c 10    # about 2 seconds
 
 - Output from different jobs can interleave, because results print as they finish.
 - If you interrupt a run, check for leftover processes with `ps aux | grep sleep`. It should show only the `grep` line.
+
+## Learning Note
+
+I built this little command-line tool while learning Go concurrency, goroutines, channels, context, and process management. I also spent time understanding how the different parts of the code work together rather than just getting the program running.
+
+I'm still learning, so if you have any suggestions or ideas for improvement, I'd be happy to hear them and try to implement them
