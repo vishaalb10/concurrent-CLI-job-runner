@@ -1,6 +1,6 @@
 # Concurrent-Runner
 
-A small Go command-line tool that reads shell commands from `jobs.txt` and runs them concurrently, with a limit on how many run at once and a timeout for each one.
+A Go command-line tool that reads shell commands from `jobs.txt` and runs them concurrently, with a limit on how many run at once and a timeout for each one.
 
 ## Files
 
